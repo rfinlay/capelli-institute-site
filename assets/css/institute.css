@@ -328,7 +328,8 @@ main > section.alt{background:var(--navy-deep);}
 .product{display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:56px; align-items:start;}
 @media(max-width:899px){.product{grid-template-columns:1fr; gap:36px;}}
 .cover-stage{position:relative; display:grid; place-items:center; padding:7% 8%; background:radial-gradient(70% 55% at 50% 95%, rgba(252,179,103,.18) 0%, rgba(252,179,103,0) 70%), linear-gradient(180deg,#001734 0%, var(--navy) 100%); border:1px solid var(--hair);}
-.cover-stage img{width:min(100%,380px); box-shadow:18px 22px 56px rgba(0,0,0,.7); border:1px solid rgba(252,179,103,.25); transition:opacity .25s;}
+/* Same rule on the product page: one height for every cover, width follows the art's own shape. */
+.cover-stage img{width:auto; max-width:100%; height:clamp(320px,44vw,540px); object-fit:contain; box-shadow:18px 22px 56px rgba(0,0,0,.7); border:1px solid rgba(252,179,103,.25); transition:opacity .25s;}
 .cover-stage img.swap{opacity:0;}
 .cover-stage .no-cover{width:min(100%,320px); aspect-ratio:2/3; border:1px dashed var(--gold-deep); display:grid; place-items:center; text-align:center; padding:12%; color:var(--body-dim); font-style:italic;}
 .cover-stage figcaption{margin-top:14px; font-family:var(--display); font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--gold-deep); text-align:center;}
@@ -412,9 +413,11 @@ main > section.alt{background:var(--navy-deep);}
 .lecture{display:flex; flex-direction:column; background:var(--card); border:1px solid var(--hair); transition:border-color .2s,transform .2s; position:relative;}
 .lecture:hover{border-color:var(--gold); transform:translateY(-3px);}
 .lecture:focus-within{outline:3px solid var(--gold); outline-offset:2px;}
-/* Each lecture cover is shown whole, as on Sam's showcase sheet, never cropped to a landscape slot. */
-.lecture .art{position:relative; aspect-ratio:2/3; overflow:hidden; background:var(--navy-deep);}
-.lecture .art img{width:100%; height:100%; object-fit:contain; object-position:center;}
+/* Each lecture cover is shown whole, as on Sam's showcase sheet, never cropped. Sam's print covers come in two
+   shapes (tall 2:3 and the squarer 1199x1312 books), so every cover is boxed to the same slot and given the SAME
+   HEIGHT, like books of one height on a shelf: the taller one simply reads narrower, nothing is stretched or cut. */
+.lecture .art{position:relative; aspect-ratio:1/1.05; min-height:0; overflow:hidden; background:var(--navy-deep); display:grid; grid-template:100% / 100%; place-items:center; padding:5%; box-sizing:border-box;}
+.lecture .art img{display:block; width:100%; height:100%; object-fit:contain; object-position:center; filter:drop-shadow(10px 14px 18px rgba(0,0,0,.6));}
 .lecture .num{position:absolute; top:12px; left:12px; z-index:2; font-family:var(--display); font-size:11px; letter-spacing:.2em; color:var(--gold); background:rgba(0,12,30,.85); border:1px solid var(--gold-deep); padding:5px 9px;}
 .lecture .body{padding:20px 22px 22px; display:flex; flex-direction:column; flex:1; gap:10px;}
 .lecture .series{font-family:var(--display); font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-deep);}
