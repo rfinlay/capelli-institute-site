@@ -329,7 +329,7 @@ main > section.alt{background:var(--navy-deep);}
 @media(max-width:899px){.product{grid-template-columns:1fr; gap:36px;}}
 .cover-stage{position:relative; display:grid; place-items:center; padding:7% 8%; background:radial-gradient(70% 55% at 50% 95%, rgba(252,179,103,.18) 0%, rgba(252,179,103,0) 70%), linear-gradient(180deg,#001734 0%, var(--navy) 100%); border:1px solid var(--hair);}
 /* Same rule on the product page: one height for every cover, width follows the art's own shape. */
-.cover-stage img{width:auto; max-width:100%; height:clamp(320px,44vw,540px); object-fit:contain; box-shadow:18px 22px 56px rgba(0,0,0,.7); border:1px solid rgba(252,179,103,.25); transition:opacity .25s;}
+.cover-stage img[data-cover]{width:auto; max-width:100%; height:clamp(320px,44vw,540px); object-fit:contain; box-shadow:18px 22px 56px rgba(0,0,0,.7); border:1px solid rgba(252,179,103,.25); transition:opacity .25s;}
 .cover-stage img.swap{opacity:0;}
 .cover-stage .no-cover{width:min(100%,320px); aspect-ratio:2/3; border:1px dashed var(--gold-deep); display:grid; place-items:center; text-align:center; padding:12%; color:var(--body-dim); font-style:italic;}
 .cover-stage figcaption{margin-top:14px; font-family:var(--display); font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--gold-deep); text-align:center;}
