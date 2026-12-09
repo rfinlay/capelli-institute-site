@@ -329,6 +329,9 @@ def header(root, current):
 <main id="main">
 """
 
+# Designer credit, requested by the client on Dec 8, 2026 ("put the web developer down there with your name").
+DESIGNER_URL = "https://rfinlay.github.io/rgf-holiday-launch/"
+
 def footer(root):
     return f"""</main>
 
@@ -363,6 +366,7 @@ def footer(root):
     <div class="legal">
       <span>&copy; 2026 The Capelli Institute{TM} · El Paso, Texas · All written works &copy; Dr. Samuel Capelli</span>
       <span><a href="{root}legal/privacy.html">Privacy</a> · <a href="{root}legal/terms.html">Terms</a> · <a href="{root}coming-soon.html">Launch notice</a></span>
+      <span class="credit">Website designed by <a href="{DESIGNER_URL}" rel="noopener">Rick Finlay, RGF Global Ventures</a></span>
     </div>
   </div>
 </footer>
@@ -1307,7 +1311,7 @@ def build_coming_soon():
     </div>
   </div>
 </main>
-<footer class="teaser-foot">&copy; 2026 The Capelli Institute{TM} · El Paso, Texas · <a href="index.html" style="color:inherit">Enter the site</a></footer>
+<footer class="teaser-foot">&copy; 2026 The Capelli Institute{TM} · El Paso, Texas · <a href="index.html" style="color:inherit">Enter the site</a> · Website designed by <a href="{DESIGNER_URL}" rel="noopener" style="color:inherit">Rick Finlay, RGF Global Ventures</a></footer>
 <script src="assets/js/institute.js"></script>
 </body>
 </html>

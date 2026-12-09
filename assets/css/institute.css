@@ -251,6 +251,8 @@ p:last-child{margin-bottom:0;}
 .site-foot .brand{font-family:var(--display); color:var(--gold); font-size:18px; letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px;}
 .site-foot .legal{grid-column:1/-1; border-top:1px solid var(--hair); padding-top:16px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; font-size:14px;}
 .site-foot .legal a{color:var(--body-dim);}
+.site-foot .credit{flex-basis:100%; font-size:13px; color:var(--body-dim); opacity:.85;}
+.site-foot .credit a{color:inherit; text-decoration:underline; text-underline-offset:3px;}
 @media(max-width:767px){.site-foot .wrap{grid-template-columns:1fr; gap:22px;}}
 
 /* ---------- inner pages ---------- */

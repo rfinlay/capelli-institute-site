@@ -92,6 +92,20 @@
       },
       "editions": [
         {
+          "key": "hardback",
+          "sku": "FEP-HB",
+          "name": "Hardback Edition",
+          "binding": "Hardback",
+          "tagline": null,
+          "isbn": null,
+          "price": null,
+          "stock": "preorder",
+          "buyUrl": null,
+          "amazonUrl": null,
+          "image": "assets/img/covers/five-elemental-hardback.jpg",
+          "imageAlt": "A Five Elemental Philosophy, hardback. Deep green cloth with gold lettering and five gold roundels, mountain, wave, wind, flame and galaxy, arranged in a ring."
+        },
+        {
           "sku": "FEP-PB",
           "key": "paperback",
           "name": "Paperback Edition",
@@ -205,7 +219,7 @@
           "buyUrl": null,
           "amazonUrl": null,
           "image": "assets/img/covers/architecture-hardback.jpg",
-          "imageAlt": "The Architecture of Universal Order, hardback. A seated figure before a golden tree of light framed by stone pillars, mountains and a sunlit valley beyond."
+          "imageAlt": "The Architecture of Universal Order, hardback. Dark brown marbled cover with gold lettering, the subtitle A Philosophical Foundation for a Coherent, Responsible, and Purposeful Life, and an armillary sphere within laurel branches."
         },
         {
           "sku": "AUO-SE",
@@ -233,7 +247,7 @@
           "buyUrl": null,
           "amazonUrl": null,
           "image": "assets/img/covers/architecture-paperback.jpg",
-          "imageAlt": "The Architecture of Universal Order, paperback edition, same cover art as the hardback."
+          "imageAlt": "The Architecture of Universal Order, paperback edition."
         }
       ]
     },
@@ -414,8 +428,8 @@
           "stock": "preorder",
           "buyUrl": null,
           "amazonUrl": null,
-          "image": "assets/img/covers/zenpai-paperback.jpg",
-          "imageAlt": "ZenPai, Balanced Conscious Movement, hardback. A martial artist holds a wide stance on a rocky summit above cloud-filled valleys at sunrise."
+          "image": "assets/img/covers/zenpai-hardback.jpg",
+          "imageAlt": "ZenPai, Balanced Conscious Movement, hardback. Deep red marbled cover with gold lettering and a gold bonsai tree over a hill inside a brushed circle."
         },
         {
           "sku": "ZEN-LB",
@@ -456,7 +470,7 @@
         "synopsis": "Human behavior does not begin with action. It begins with perception, thought, interpretation, and the emotional responses that influence our decisions. In this lecture, I examine the architecture of human choice and the processes that occur before behavior becomes visible. We explore how subconscious programming and emotional activation can influence our responses, often without conscious evaluation. The objective is to recognize the difference between reacting and choosing. When we develop awareness, examine the facts, and consider consequences before acting, we begin directing our lives with greater purpose. Choice is not simply the freedom to act. It is the responsibility to understand what we are choosing and why.",
         "excerpt": "When we talk about choice, most people believe they are choosing. But what is actually happening is a reaction based on perception, emotion, and conditioning. The first step is awareness. If you are not aware of what is happening inside you, then you are not choosing. You are reacting. And reaction is not freedom. Reaction is conditioning…",
         "image": "assets/img/lectures/the-architecture-of-human-choice.jpg",
-        "imageAlt": "Lecture No. 001, The Architecture of Human Choice. Lectures in Print, Lecture No. 001, The Architecture of Human Choice. An armillary sphere and open book on a stone balustrade overlooking a river valley at sunrise.",
+        "imageAlt": "Lectures in Print, Lecture No. 001, The Architecture of Human Choice. An antique parchment cover with a dark leather spine, a globe, compasses and stacked books in laurel branches.",
         "collectorImage": "assets/img/lectures/the-architecture-of-human-choice-collector.jpg",
         "collectorImageAlt": "Lecture No. 001, leather bound. Navy leather with the Lectures in Print open-book emblem in gold foil.",
         "video": null,
@@ -490,8 +504,8 @@
         "subtitle": null,
         "synopsis": "Healthy relationships require more than affection, attraction, or the desire to remain together. They require individuals who understand communication, trust, responsibility, and respect. In this lecture, I examine the thinking and behavioral patterns that strengthen relationships and those that gradually create conflict, misunderstanding, and instability. We explore how personal perceptions, entitlement, emotional reactions, and the unwillingness to accept accountability can interfere with healthy communication. The objective is not to determine who is right or wrong, but to understand how our individual behavior contributes to the relationship. Before evaluating another person, we must first be willing to examine ourselves.",
         "excerpt": null,
-        "image": "assets/img/lectures/cover-pending.jpg",
-        "imageAlt": "Lecture No. 002, Healthy Relationships. Cover art to come; the Lectures in Print emblem on navy.",
+        "image": "assets/img/lectures/healthy-relationships.jpg",
+        "imageAlt": "Lectures in Print, Lecture No. 002, Healthy Relationships. An antique parchment cover with a worn leather spine and an engraved handshake in laurel branches.",
         "_artNote": "COPY NEEDED: cover art for this lecture. Placeholder shows the Lectures in Print emblem until Sam sends the cover.",
         "video": null,
         "editions": [
@@ -515,7 +529,7 @@
         "synopsis": "Emotions are alarms. They communicate that something requires our attention, but they do not necessarily establish what is true or determine how we should respond. In this lecture, I examine the relationship among perception, subconscious programming, physiological activation, and behavioral choice. Through the Law of Order and the Law of Disorder, we explore how individuals can move from automatic reactions toward deliberate evaluation. Emotional regulation does not require us to eliminate anger, fear, frustration, or disappointment. It requires us to recognize the activation, investigate its meaning, examine the consequences, and determine an appropriate response. The objective is to learn how to experience emotion without surrendering responsibility for our behavior.",
         "excerpt": null,
         "image": "assets/img/lectures/emotional-regulation-in-real-life.jpg",
-        "imageAlt": "Lecture No. 003, Emotional Regulation in Real Life. A glowing brain illustration above a sunlit landscape.",
+        "imageAlt": "Lectures in Print, Lecture No. 003, Emotional Regulation in Real Life. An antique parchment cover with a worn leather spine and an engraved seated figure in thought beneath a tree.",
         "_artNote": "Sam's cover art for this lecture still carries the interim number 002; his master catalog (Oct 26, 2026) makes it No. 003. Replace the art when he sends the renumbered cover.",
         "video": null,
         "editions": [
