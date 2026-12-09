@@ -188,7 +188,7 @@
     {
       "slug": "the-architecture-of-universal-order",
       "title": "The Architecture of Universal Order",
-      "subtitle": "Laws of Consciousness, Balance, and Evolution",
+      "subtitle": "A Philosophical Foundation for a Coherent, Responsible, and Purposeful Life",
       "keywords": [
         "Awareness",
         "Balance",
@@ -212,8 +212,8 @@
           "name": "Hardback Edition",
           "tagline": null,
           "binding": "Hardback",
-          "isbn": "978-1-7360000-0-0",
-          "_isbnNote": "Printed on the back-cover art Sam sent. Open question Q20: real or placeholder art? Confirm before any Amazon listing.",
+          "isbn": "978-1-964872-00-1",
+          "_isbnNote": "Printed on the back of the FINAL PRINT PREVIEW cover sent Dec 8, 2026 (replaces 978-1-7360000-0-0 from the earlier placeholder art). Confirm with the client before any Amazon listing.",
           "price": null,
           "stock": "preorder",
           "buyUrl": null,
@@ -249,7 +249,8 @@
           "image": "assets/img/covers/architecture-paperback.jpg",
           "imageAlt": "The Architecture of Universal Order, paperback edition."
         }
-      ]
+      ],
+      "_subtitleNote": "Subtitle as printed on the FINAL PRINT PREVIEW cover the client sent Dec 8, 2026. Earlier art read 'Laws of Consciousness, Balance, and Evolution'."
     },
     {
       "slug": "the-void-in-separation-theory",
